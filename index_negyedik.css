@@ -1,0 +1,45 @@
+#content{
+    height: 80vh;
+    width: 100%;
+}
+#lila{
+    background-color: purple;
+    display: flex;
+    justify-content: flex-start;
+    height: 10%;
+    align-items: center;
+}
+#lila>div:nth-child(1){
+    margin-left: 4.5%;
+}
+#lila>div{
+    background-color: aqua;
+    height: 53%;
+    width: 5.5%;
+    margin: 10px;
+}
+#sarga{
+    width: 62.2%;
+    background-color: yellow;
+    height: 100%;
+    float: right;
+    margin: 10px;
+    margin-left: 0;
+    margin-right: 4.5%;
+}
+#zold{
+    width: 28.2%;
+    background-color: green;
+    height: 100%;
+    float: left;
+    margin: 10px;
+    margin-right: 0;
+    margin-left: 4.5%;
+}
+#szurke{
+    width: 91%;
+    height: 10%;
+    background-color: grey;
+    float: left;
+    margin-left: 4.5%;
+}
